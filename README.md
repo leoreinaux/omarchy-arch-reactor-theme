@@ -1,5 +1,7 @@
 # Arch Reactor
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/arch-reactor)
+
 A graphite Omarchy theme with ice-blue focus borders and warm copper highlights. The default wallpaper leaves the left half of the desktop clear for windows.
 
 ![Arch Reactor desktop with the Ignition wallpaper and dock](preview.png)
